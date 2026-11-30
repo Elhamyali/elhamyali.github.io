@@ -7,6 +7,7 @@ export function GET() {
 	const pages = [
 		"/",
 		"/about/",
+		"/crochet/",
 		"/blog/",
 		"/contact/",
 		"/johns-hopkins-study/",

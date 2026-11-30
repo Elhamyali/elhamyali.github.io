@@ -5,6 +5,13 @@ export const prerender = true;
 export function GET() {
 	const pages = [
 		{
+			title: "Crochet",
+			description: "Crochet projects, amigurumi, and workshops with Elham Y. Ali.",
+			href: "/crochet/",
+			type: "page",
+			categories: []
+		},
+		{
 			title: "About",
 			description:
 				"Researcher and data storyteller working across climate change, public health, health equity, and civic technology.",
