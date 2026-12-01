@@ -5,7 +5,7 @@
 	const metadata = {
 		title: "Crochet",
 		description:
-			"Small stuffed toys, things for the home, and clothes — made one stitch at a time.",
+			"I like to make whimsical things that bring people joy and make them laugh.",
 		href: "/crochet/",
 		image: "/images/crochet/1.png",
 		imageAlt: "A crochet project by Elham Y. Ali"
@@ -55,18 +55,17 @@
 
 <ArticleLayout {metadata}>
 	<p>
-		I’ve been crocheting for 15 years. I make amigurumi (small stuffed toys), things for
-		the home, and clothes. I like making things that make me smile, like a rainbow
-		dinosaur or a frog with big googly eyes. It can be calming to settle into the rhythm
-		of a stitch, and it’s fun to see what a ball of yarn can become. My favorite part of
-		teaching is hearing someone look down at their first project and say, “I made that!”
+		I’ve been crocheting for 15 years. I make a lot of amigurumi (small stuffed toys),
+		along with things for the home and clothes. I especially like making things that
+		make people smile or feel like a kid again, whether it’s a rainbow dinosaur or a
+		frog with big googly eyes.
 	</p>
 	<p>
-		Reading a crochet pattern can feel like learning a new language. We take it one
-		stitch at a time, with room to practice, make mistakes, and try again. Once you know
-		how to count stitches, read a pattern, and shape a piece, you can use those skills
-		for years. I love seeing someone go from practicing their first stitch to picking
-		out a project they’re excited to make on their own. If you’re looking for a crochet
+		I love teaching people how to crochet and seeing their surprise at what a ball of
+		yarn can become. Reading a pattern can feel like learning a new language. We take it
+		one stitch at a time, with room to practice, make mistakes, and try again. Once you
+		can count stitches, read a pattern, and shape a piece, you have skills you can use
+		for life to make all sorts of things on your own. If you’re looking for a crochet
 		instructor or want to plan a workshop together, I’d love to hear from you.
 	</p>
 	<a class="study-btn" href="mailto:elham.yusufali@gmail.com">Get in touch</a>
